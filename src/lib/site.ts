@@ -138,10 +138,10 @@ export const roles: Role[] = [
     type: "Full-time",
     highlight: true,
     summary:
-      "Hired as the first Director of Data and built the warehouse from scratch. HubSpot renewal and expansion in dbt became the GTM layer Revenue, CS, and Finance actually query.",
+      "As Vitable’s first Director of Data, I strengthened GTM strategy by modeling renewals and expansion in the existing warehouse. Revenue, CS, and Finance now use the same numbers.",
     bullets: [
-      "Hired as the first Director of Data and built the warehouse from scratch.",
-      "Modeled HubSpot renewal and expansion in dbt. The warehouse became the GTM layer Revenue and CS actually used, and Finance queried the same models.",
+      "Strengthened Vitable’s GTM strategy by giving Revenue, CS, and Finance a shared view of customer data in the existing warehouse.",
+      "Modeled HubSpot renewal and expansion data in dbt so all three teams could query the same metrics.",
       "Pushed warehouse dates and signals back into HubSpot with Hightouch. Built lead scoring for the top-of-funnel team.",
       "Ran warehouse jobs on Prefect. Self-serve BI left Metabase. Finance and Ops now query Lightdash.",
     ],
@@ -606,15 +606,15 @@ export const projects: Project[] = [
     year: "2026",
     company: "Vitable Health",
     oneLiner:
-      "A greenfield warehouse built from zero into a shared revenue truth that GTM, CS, and Finance all use.",
+      "Shared renewal, expansion, and lead-scoring models in Vitable’s existing warehouse helped Revenue, CS, and Finance align on GTM strategy.",
     problem:
       "GTM, CS, and Finance were not looking at the same customer truth. BI lived in one tool, CRM dates and scores stayed trapped in another, and every team had its own spreadsheet version of reality.",
     approach:
-      "Stand up a greenfield warehouse with shared models for renewal, expansion, and lead scoring. Make the warehouse the source of truth, then push clean signals back to the CRM so every team works from the same numbers.",
+      "Extend the existing warehouse with shared models for renewals, expansion, and lead scoring. Sync key dates and scores back to HubSpot so teams can use them in their daily work.",
     solution: [
       {
-        title: "Greenfield warehouse",
-        body: "Built from zero by a founding data seat — no legacy migration, no shadow spreadsheet layer.",
+        title: "GTM reporting",
+        body: "Gave Finance and Ops self-service access to warehouse data through Lightdash.",
       },
       {
         title: "Shared revenue models",
